@@ -1,0 +1,3 @@
+testName,email,passowrd,expected
+Valid Login,pavanol@abc.com,test@123,success
+Invalid Login,abcxyz@xyz.com,abcxyz,failure
