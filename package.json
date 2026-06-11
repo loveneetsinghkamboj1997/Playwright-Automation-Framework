@@ -3,7 +3,12 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "scripts": {},
+  "scripts": {
+    "test:master": "playwright test --grep @master",
+    "test:smoke": "playwright test --grep @smoke",
+    "test:smoke:debug": "playwright test --grep @smoke --debug",
+    "test:data-driven": "playwright test --grep @data-driven"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",

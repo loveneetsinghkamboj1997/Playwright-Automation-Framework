@@ -1,14 +1,12 @@
 [
     {
         "testName": "Valid Login",
-        "email": "pavanol@abc.com",
-        "passowrd": "test@123",
-        "expected": "success"
+        "email": "TestTest1@gmail.com",
+        "passowrd": "9045304864"
     },
-    {
+     {
         "testName": "Invalid Login",
-        "email": "abcxyz@xyz.com",
-        "passowrd": "abcxyz",
-        "expected": "failure"
+        "email": "abcxyz@loveneet.com",
+        "passowrd": "abcxyz"
     }
 ]

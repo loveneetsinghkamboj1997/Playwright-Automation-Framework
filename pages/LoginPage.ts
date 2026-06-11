@@ -17,7 +17,7 @@ export class LoginPage{
         this.textboxEmailID=page.getByPlaceholder('E-Mail Address');
         this.textboxPasswprd=page.getByRole("textbox",{name:"Password"});
         this.buttonLogin=page.getByRole("button",{name:"Login"});
-        this.invalidCredentialMessage=page.getByText('Warning: Your account has');
+        this.invalidCredentialMessage=page.getByText('Warning: No match for E-Mail Address');
          this.validCredentialMessage=page.locator("#content h2:has-text('My Account')");
     }
 

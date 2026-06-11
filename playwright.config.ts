@@ -3,9 +3,9 @@ import { defineConfig, devices } from '@playwright/test';
 export default defineConfig({
   timeout: 30 * 1000,
   testDir: './tests',
-  fullyParallel: false,
+  fullyParallel: true,
   retries:1,
-  workers: 2,
+  workers: 4,
 
   reporter: [
     ['html'],
